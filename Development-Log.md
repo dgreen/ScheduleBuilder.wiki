@@ -11,5 +11,5 @@ Prior to any documented work here, I developed a command line workflow for creat
 **20181118** Incrementally, created the GUI in NetBeans 9 JavaFX code resulting in the following. No event code, no error correction code,
 no prevention of resizing.
 
-![Initial GUI coded in NetBeans when running](https://raw.githubusercontent.com/wiki/dgreen/ScheduleBuilder/LayoutManagerUsage.PNG)
+![Initial GUI coded in NetBeans when running](https://raw.githubusercontent.com/wiki/dgreen/ScheduleBuilder/InitialCodedGUI.PNG)
 

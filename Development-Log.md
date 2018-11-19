@@ -7,3 +7,9 @@ Prior to any documented work here, I developed a command line workflow for creat
 **20181117** On the plane ride home, I decided to implement the first version in JavaFX using the code approach.  I decided that a BorderPane would gain in the top portion, the three configuration items, the center would be a grid with the process, and the bottom section would contain Version and author information.
 
 ![Layout Managers](https://raw.githubusercontent.com/wiki/dgreen/ScheduleBuilder/LayoutManagerUsage.PNG)
+
+**20181118** Incrementally, created the GUI in NetBeans 9 JavaFX code resulting in the following. No event code, no error correction code,
+no prevention of resizing.
+
+![Initial GUI coded in NetBeans when running](https://raw.githubusercontent.com/wiki/dgreen/ScheduleBuilder/LayoutManagerUsage.PNG)
+

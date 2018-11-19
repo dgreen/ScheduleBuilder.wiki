@@ -8,6 +8,6 @@ Prior to any documented work here, I developed a command line workflow for creat
 
 ![Layout Managers][]
 
-[InitialGUIConcept]: InitialGUIConcept.png width="50%" style="text-align: center;" 
-[Layout Managers]: LayoutManagerUsage.png width="50%" style="text-align: center;" 
+[InitialGUIConcept]: https://raw.githubusercontent.com/wiki/dgreen/ScheduleBuilder/InitialGUIConcept.png width="50%" style="text-align: center;" 
+[Layout Managers]: https://raw.githubusercontent.com/wiki/dgreen/ScheduleBuilder/LayoutManagerUsage.PNG width="50%" style="text-align: center;" 
 

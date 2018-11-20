@@ -5,22 +5,28 @@
 * - [X] Sketch GUI
 * - [X] Map to Layouts
 * - [X] Code basic GUI
-* - [ ] Code behaviors for each button
-* - [ ] Wire behaviors to each button
+* - [X] Code behaviors for each button
+* - [X] Wire behaviors to each button
 
 ## Should
 
-* Should disable buttons for inappropriate (at this time) behaviors
-* Code JUnit tests for each behavior
-* Recode GUI using SceneBuilder
+* - [X] Copy a file template for initial spreadsheet use.
+* - [ ] Consider using EDITOR environmental variable instead of open/start
+* - [ ] Swap "open" for "start" if on Windows on behaviors
+* - [ ] Should disable buttons for inappropriate (at this time) behaviors
+* - [ ] Code JUnit tests for each behavior
+* - [ ] Recode GUI using SceneBuilder
+* - [ ] Make Dispatch a singleton (and perhaps ScheduleBuilder also)
+* - [ ] Remember present configuration
 
 ## Could
 
-* Replace external behavior Multi-Markdown behavior with Java Library
-* Replace merge code with Java code
-* Replace view with Java Code
-* Replace merge with Java Code
-* Replace edit template and touchUp with Java Code
-* Replace schedule build with Java Code
+* - [ ] Replace external behavior Multi-Markdown behavior with Java Library
+* - [ ] Replace merge code with Java code
+* - [ ] Replace view with Java Code
+* - [ ] Replace merge with Java Code
+* - [ ] Replace edit template and touchUp with Java Code
+* - [ ] Replace schedule build with Java Code
 
 ## Won't
+

@@ -13,3 +13,7 @@ no prevention of resizing.
 
 ![Initial GUI coded in NetBeans when running](https://raw.githubusercontent.com/wiki/dgreen/ScheduleBuilder/InitialCodedGUI.png)
 
+**20181129** Created code to link to the various actions.  Presently, they are tied to where they happened
+to be deployed on my test system.  They should become standardized or become part of the package.
+
+**20181129** Completed the present MUST from the MOSCOW list as well as one SHOULD.

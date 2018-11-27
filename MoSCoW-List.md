@@ -13,7 +13,8 @@
 * - [X] Copy a file template for initial spreadsheet use.
 * - [ ] Consider using EDITOR environmental variable instead of open/start
 * - [ ] Swap "open" for "start" if on Windows on behaviors
-* - [ ] Should disable buttons for inappropriate (at this time) behaviors
+* - [x] Should disable buttons for inappropriate (at this time) behaviors
+* - [x] Prevent resizing
 * - [ ] Code JUnit tests for each behavior
 * - [ ] Recode GUI using SceneBuilder
 * - [ ] Make Dispatch a singleton (and perhaps ScheduleBuilder also)

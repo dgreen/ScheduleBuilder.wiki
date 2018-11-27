@@ -23,6 +23,6 @@ to be deployed on my test system.  They should become standardized or become par
 Initial version of a set of rules to control which buttons are enabled.  There should probably be more
 indication of what steps have been done.
 
-![Button Enabled Rules]((https://raw.githubusercontent.com/wiki/dgreen/ScheduleBuilder/ButtonEnabledRules.png))
+![Button Enabled Rules](https://raw.githubusercontent.com/wiki/dgreen/ScheduleBuilder/ButtonEnabledRules.png)
 
 

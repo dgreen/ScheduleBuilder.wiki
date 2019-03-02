@@ -25,4 +25,7 @@ indication of what steps have been done.
 
 ![Button Enabled Rules](https://raw.githubusercontent.com/wiki/dgreen/ScheduleBuilder/ButtonEnabledRules.png)
 
+**20190301** Converted to work in CoolBeans with JDK10 and OpenJFX.  Not pretty but a start.
+
+Followed ideas from [Geertjan Wielenga's Youtube Video](https://www.youtube.com/watch?v=l9aoicDiQ_A).  Basically the Netbeans project builder as well as migrator are broke and one must do some manual operations to allow building the code.  Presently, it will launch from the command line or from the IDE but not from Finder in macOS.  It looks like things might improve in future releases as the open source world recovers from the transient introduced by Oracle's turning things over to different groups.  This code is presently in the v1.2 branch and not in master but eventually...
 

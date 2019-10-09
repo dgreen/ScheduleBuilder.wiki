@@ -31,3 +31,4 @@ Followed ideas from [Geertjan Wielenga's Youtube Video](https://www.youtube.com/
 
 **20190321** Added additional "Should" items to MoSCoW list
 
+**20191009** Convert build system to Maven including j-link which allows a standalone program.

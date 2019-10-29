@@ -1,4 +1,4 @@
-Prior to any documented work here, I developed a command line workflow for creating schedules and over the years it evolved to the present form.  Over the last week or so, some thought about adding a shell to guide the workflow has occurred.
+Prior to any documented work here, I developed a command-line workflow for creating schedules and over the years it evolved to the present form.  Over the last week or so, some thought about adding a shell to guide the workflow has occurred.
 
 **20181114** On a plane ride to Vancouver, I sketched the initial GUI concept on my iPad using GoodNotes.  I was hopeful that a base implementation would be done on 20181118 but other priorities won out.
 
@@ -27,8 +27,10 @@ indication of what steps have been done.
 
 **20190301** Converted to work in CoolBeans with JDK10 and OpenJFX.  Not pretty but a start.
 
-Followed ideas from [Geertjan Wielenga's Youtube Video](https://www.youtube.com/watch?v=l9aoicDiQ_A).  Basically the Netbeans project builder as well as migrator are broke and one must do some manual operations to allow building the code.  Presently, it will launch from the command line or from the IDE but not from Finder in macOS.  It looks like things might improve in future releases as the open source world recovers from the transient introduced by Oracle's turning things over to different groups.  This code is presently in the v1.2 branch and not in master but eventually...
+Followed ideas from [Geertjan Wielenga's Youtube Video](https://www.youtube.com/watch?v=l9aoicDiQ_A).  Basically, the Netbeans project builder as well as the migrator are broke and one must do some manual operations to allow building the code.  Presently, it will launch from the command line or from the IDE but not from Finder in macOS.  It looks like things might improve in future releases as the open-source world recovers from the transient introduced by Oracle's turning things over to different groups.  This code is presently in the v1.2 branch <del>and not in master but eventually...</del>
 
 **20190321** Added additional "Should" items to MoSCoW list
 
-**20191009** Convert build system to Maven including j-link which allows a standalone program.
+**20191009** Convert build system to Maven including j-link which allows a standalone program. See [gist](https://gist.github.com/dgreen/e1ae4636f311d38758dafdd7b0decf0f). The active code is back in the master branch.
+
+**20191024** There is a companion project similar to the same basic design but using [SceneBuilder/FXML](https://github.com/dgreen/ScheduleBuilder-FXML).

@@ -19,7 +19,7 @@
 * - [x] Should disable buttons for inappropriate (at this time) behaviors
 * - [x] Prevent resizing
 * - [ ] Code JUnit tests for each behavior
-* - [ ] Recode GUI using SceneBuilder
+* - [X] Recode GUI using SceneBuilder see <https://github.com/dgreen/ScheduleBuilder-FXML>
 * - [ ] Make Dispatch a singleton (and perhaps ScheduleBuilder also)
 * - [ ] Remember present configuration
 * - [ ] Add downstream PDF processing to tool
